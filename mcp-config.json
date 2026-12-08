@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cooprank": {
+      "url": "https://cooprank.com/api/mcp",
+      "description": "Public read-only CoopRank MCP server: game server RAM formulas, 24-host live price estimates, deployment guides, and game booster comparisons."
+    }
+  }
+}
