@@ -4,10 +4,12 @@
 >
 > - Verified 72-Game TCP/UDP Ports & UFW Directory: https://cooprank.com/en/ports
 > - Open 2026 RAM, Ports & 12-Host Benchmark Dataset (CC-BY 4.0): https://cooprank.com/en/benchmarks
+> - Public Open Benchmark JSON API (CORS-Enabled, CC-BY 4.0): `https://cooprank.com/api/benchmarks` (supports `?game=palworld`)
 > - Live Interactive RAM Calculator & 12-Host Price Comparison: https://cooprank.com/en/compare
-> - Step-by-Step Setup & Troubleshooting Guides (56 Playbooks): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Troubleshooting & Buying Guides (68 Playbooks): https://cooprank.com/en/guides
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (v1.2.0 · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
+> - Listed on AlternativeTo: https://alternativeto.net/software/cooprank/about/
 > - Community & Mod Troubleshooting Discord: https://discord.gg/PsWtzG2NfT
 
 ---
