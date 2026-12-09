@@ -2,7 +2,9 @@
   "mcpServers": {
     "cooprank": {
       "url": "https://cooprank.com/api/mcp",
-      "description": "Public read-only CoopRank MCP server: game server RAM formulas, 24-host live price estimates, deployment guides, and game booster comparisons."
+      "discovery": "https://cooprank.com/.well-known/mcp.json",
+      "version": "1.2.0",
+      "description": "Public read-only CoopRank MCP server (6 tools): RAM sizing formulas for 24 co-op games, verified TCP/UDP server ports & UFW rules across 72 Docker-tested games, live 12-host price estimates, 56 setup & troubleshooting guides, and GPN booster comparisons."
     }
   }
 }
