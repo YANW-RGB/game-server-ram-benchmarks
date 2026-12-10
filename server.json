@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YANW-RGB/cooprank-mcp",
+  "title": "CoopRank Game Server MCP",
+  "description": "Public read-only MCP for 72 co-op game servers: RAM formulas, TCP/UDP ports, pricing & 68 guides.",
+  "version": "1.2.0",
+  "websiteUrl": "https://cooprank.com",
+  "icons": [
+    {
+      "src": "https://cooprank.com/apple-icon",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/YANW-RGB/game-server-ram-benchmarks",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cooprank.com/api/mcp"
+    }
+  ]
+}
