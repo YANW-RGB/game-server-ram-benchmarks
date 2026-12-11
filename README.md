@@ -6,9 +6,14 @@
 > - Open 2026 RAM, Ports & Cloud/VPS Benchmark Dataset (CC-BY 4.0): https://cooprank.com/en/benchmarks
 > - Public Open Benchmark JSON API (CORS-Enabled, CC-BY 4.0): `https://cooprank.com/api/benchmarks` (supports `?game=palworld`)
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
-> - Step-by-Step Setup, Troubleshooting & Buying Guides (68 Playbooks): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Troubleshooting & Buying Guides (76 Playbooks): https://cooprank.com/en/guides
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (v1.2.0 · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
+> - Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`, v1.2.0): https://registry.modelcontextprotocol.io/v0.1/servers?search=cooprank ([`server.json`](./server.json) included in repo root)
+> - HostingSeekers Verified Profile: https://www.hostingseekers.com/company/cooprank/detail
+> - Product Hunt: https://www.producthunt.com/products/cooprank
+> - Official YouTube Tutorials (`@cooprank`): https://www.youtube.com/@cooprank
+> - VibeRank: https://viberank.dev/apps/CoopRank
 > - Listed on AlternativeTo: https://alternativeto.net/software/cooprank/about/
 > - Community & Mod Troubleshooting Discord: https://discord.gg/PsWtzG2NfT
 
@@ -75,7 +80,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) with **6 tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
 - `estimate_game_server_cost` — live RAM sizing & Cloud vs. DIY VPS cost comparison
-- `get_deployment_guide` — 68 setup, troubleshooting & buying playbooks
+- `get_deployment_guide` — 76 setup, troubleshooting & buying playbooks
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
 - `search_cloud_games` — search all 72 Docker-verified instant-deploy games
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
