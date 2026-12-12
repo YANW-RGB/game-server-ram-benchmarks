@@ -6,16 +6,20 @@
 > - Open 2026 RAM, Ports & Cloud/VPS Benchmark Dataset (CC-BY 4.0): https://cooprank.com/en/benchmarks
 > - Public Open Benchmark JSON API (CORS-Enabled, CC-BY 4.0): `https://cooprank.com/api/benchmarks` (supports `?game=palworld`)
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
-> - Step-by-Step Setup, Troubleshooting & Buying Guides (76 Playbooks): https://cooprank.com/en/guides
+> - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
+> - Step-by-Step Setup, Error-Fix & Buying Guides (98 Playbooks): https://cooprank.com/en/guides
+> - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
-> - Live Public Read-Only MCP Endpoint (v1.2.0 · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
-> - Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`, v1.2.0): https://registry.modelcontextprotocol.io/v0.1/servers?search=cooprank ([`server.json`](./server.json) included in repo root)
+> - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
+> - Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`, v1.3.0): https://registry.modelcontextprotocol.io/v0.1/servers?search=cooprank ([`server.json`](./server.json) included in repo root)
+> - Verified MCP Trust Indexes: [mcptry (100/100 · Security A)](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) · [Glama (Grade A)](https://glama.ai/mcp/connectors/io.github.YANW-RGB/cooprank-mcp) · [Serverdex (#18 Games)](https://serverdex.io/server/io-github-yanw-rgb-cooprank-mcp) · [SealKeeper (5/5 OK)](https://sealkeeper.run/agents/cooprank.com/cooprank-com) · [M8ven Trust Index](https://m8ven.ai/mcp/yanw-rgb/game-server-ram-benchmarks)
+> - Official Engineering Blog (Hashnode) & Dev.to: https://cooprank.hashnode.dev | https://dev.to/saner_yan_8f4c566f7dced53
 > - HostingSeekers Verified Profile: https://www.hostingseekers.com/company/cooprank/detail
 > - Product Hunt: https://www.producthunt.com/products/cooprank
 > - Official YouTube Tutorials (`@cooprank`): https://www.youtube.com/@cooprank
 > - VibeRank: https://viberank.dev/apps/CoopRank
 > - Listed on AlternativeTo: https://alternativeto.net/software/cooprank/about/
-> - Community & Mod Troubleshooting Discord: https://discord.gg/PsWtzG2NfT
+> - Community & Mod Troubleshooting Discord: https://discord.gg/c6J82eA5bE
 
 ---
 
@@ -75,20 +79,38 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 
 ---
 
-## 3. Query Live Pricing, RAM Formulas & Ports via Remote MCP (v1.2.0)
+## 3. Top 10 Dedicated Server Error & Crash Quick-Fix Index (2026)
 
-CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) with **6 tools**:
+| Game | Verbatim Error / Symptom | Root Cause & Instant Fix | Full Playbook |
+| :--- | :--- | :--- | :--- |
+| **Minecraft** | `Exit Code 137` (Silent Crash) | Linux OOM Killer — leave 1.5–2 GB OS headroom below host RAM (`-Xmx6500M` on 8 GB) + Java 21 Aikar flags | [Fix Guide](https://cooprank.com/en/guides/minecraft-exit-code-137-oom-server-fix) |
+| **Minecraft** | `Can't keep up! Is the server overloaded?` | Main-thread tick >50ms — run `/spark profiler --timeout 60` & pre-gen 4500 blocks with Chunky | [Fix Guide](https://cooprank.com/en/guides/minecraft-cant-keep-up-is-the-server-overloaded-fix) |
+| **Palworld** | `Connection Timed Out` | Open **UDP** `8211` + `27015` (not TCP) in both UFW & cloud Security Group; verify `PublicIP=""` | [Fix Guide](https://cooprank.com/en/guides/palworld-server-connection-timed-out-udp-8211-fix) |
+| **Palworld** | Missing from Community Servers List | Add mandatory `EpicApp=PalServer` launch flag + open `UDP 27015` | [Fix Guide](https://cooprank.com/en/guides/palworld-server-not-showing-in-community-list-fix) |
+| **Rust** | `Disconnected: EAC Authentication Timed Out` | Sync NTP clock (`timedatectl set-ntp true`), validate SteamCMD `258550`, open `UDP 28017` query port | [Fix Guide](https://cooprank.com/en/guides/rust-server-disconnected-eac-authentication-timed-out-fix) |
+| **ARK: ASA** | Mods Not Loading / Console Crossplay Fail | Pass space-free `-mods=ID1,ID2` + `-ServerPlatform=ALL`; verify CurseForge Crossplay badge; 16 GB+ RAM | [Fix Guide](https://cooprank.com/en/guides/ark-asa-server-mods-not-loading-crossplay-fix) |
+| **Enshrouded** | Server Not Showing Up / Version Mismatch | Update SteamCMD AppID `2278520`, open `UDP 15636:15637`, connect via Steam Favorites (`IP:15637`) | [Fix Guide](https://cooprank.com/en/guides/enshrouded-server-not-showing-up-version-mismatch-fix) |
+| **Valheim** | `Incompatible Version` | Update AppID `896660`, align `public-test` beta branch & r2modman BepInEx profile, drop `-crossplay` | [Fix Guide](https://cooprank.com/en/guides/valheim-incompatible-version-server-update-fix) |
+| **Project Zomboid** | `Workshop item version is different` | Stop server cleanly, remove stale `appworkshop_108600.acf`, restart to re-fetch Workshop revisions | [Fix Guide](https://cooprank.com/en/guides/project-zomboid-server-workshop-item-version-different-fix) |
+| **7 Days to Die** | `Could not retrieve server info` / EOS Fail | Open `TCP 26900` + `UDP 26900-26903`, set `EACEnabled=true` + `ServerAllowCrossplay=true` + max 8 players | [Fix Guide](https://cooprank.com/en/guides/7-days-to-die-server-eos-crossplay-connection-failed-fix) |
+
+---
+
+## 4. Query Live Pricing, RAM Formulas, Error Fixes & Ports via Remote MCP (v1.3.0 / MCP 2025-03-26)
+
+CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) rated **100/100 (Security Grade A)** on [mcptry.com](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) with **6 read-only tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
-- `estimate_game_server_cost` — live RAM sizing & Cloud vs. DIY VPS cost comparison
-- `get_deployment_guide` — 76 setup, troubleshooting & buying playbooks
+- `estimate_game_server_cost` — live RAM sizing, CoopRank Cloud 60s flat-RAM tier (`managedCloudOption`) & DIY VPS cost comparison
+- `get_deployment_guide` — search all **98** setup, error-fix & buying playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
-- `search_cloud_games` — search all 72 Docker-verified instant-deploy games
+- `search_cloud_games` — search all 72 Docker-verified instant-deploy games across 16 global hubs
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
 
 ```bash
+# Example: Query error-fix commands for Minecraft Exit Code 137
 curl -s https://cooprank.com/api/mcp \
   -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_server_ports","arguments":{"query":"palworld"}}}'
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_deployment_guide","arguments":{"query":"exit code 137"}}}'
 ```
 
 ---
