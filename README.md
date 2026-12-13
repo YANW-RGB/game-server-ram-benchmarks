@@ -7,13 +7,16 @@
 > - Public Open Benchmark JSON API (CORS-Enabled, CC-BY 4.0): `https://cooprank.com/api/benchmarks` (supports `?game=palworld`)
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
 > - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
+> - **Free Embeddable Live TCP Server Status SVG Badge**: https://cooprank.com/en/tools?tab=status (e.g. `https://cooprank.com/api/badge?live=1&ip=mc.hypixel.net&name=Hypixel`)
 > - Step-by-Step Setup, Error-Fix & Buying Guides (98 Playbooks): https://cooprank.com/en/guides
 > - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
 > - Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`, v1.3.0): https://registry.modelcontextprotocol.io/v0.1/servers?search=cooprank ([`server.json`](./server.json) included in repo root)
 > - Verified MCP Trust Indexes: [mcptry (100/100 · Security A)](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) · [Glama (Grade A)](https://glama.ai/mcp/connectors/io.github.YANW-RGB/cooprank-mcp) · [Serverdex (#18 Games)](https://serverdex.io/server/io-github-yanw-rgb-cooprank-mcp) · [SealKeeper (5/5 OK)](https://sealkeeper.run/agents/cooprank.com/cooprank-com) · [M8ven Trust Index](https://m8ven.ai/mcp/yanw-rgb/game-server-ram-benchmarks)
+> - **Awesome MCP Servers (mcpservers.org Approved)**: https://mcpservers.org/servers/yanw-rgb/game-server-ram-benchmarks
 > - Official Engineering Blog (Hashnode) & Dev.to: https://cooprank.hashnode.dev | https://dev.to/saner_yan_8f4c566f7dced53
+> - Enshrouded, Icarus & Valheim 2026 RAM/CPU/Port Benchmarks (Hashnode): https://cooprank.hashnode.dev/enshrouded-icarus-valheim-dedicated-servers-in-2026-real-ram-cpu-port-benchmarks-stop-guessing-slots
 > - HostingSeekers Verified Profile: https://www.hostingseekers.com/company/cooprank/detail
 > - Product Hunt: https://www.producthunt.com/products/cooprank
 > - Official YouTube Tutorials (`@cooprank`): https://www.youtube.com/@cooprank
@@ -109,8 +112,8 @@ CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `htt
 ```bash
 # Example: Query error-fix commands for Minecraft Exit Code 137
 curl -s https://cooprank.com/api/mcp \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_deployment_guide","arguments":{"query":"exit code 137"}}}'
+-H "Content-Type: application/json" \
+-d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_deployment_guide","arguments":{"query":"exit code 137"}}}'
 ```
 
 ---
