@@ -1,5 +1,7 @@
 # Game Server RAM Sizing Formulas, Firewall Ports & SteamCMD Cheat Sheet (2026)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yanw-rgb-game-server-ram-benchmarks-94563d04/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yanw-rgb-game-server-ram-benchmarks-94563d04)
+
 > Open, neutral reference sheet maintained by [CoopRank](https://cooprank.com/en) covering **72 Docker-verified multiplayer dedicated servers**, **24 RAM sizing formulas**, verified **TCP/UDP firewall ports**, **Linux UFW commands**, and **SteamCMD App IDs** (Vanilla vs. Modded).
 >
 > - Verified 72-Game TCP/UDP Ports & UFW Directory: https://cooprank.com/en/ports
