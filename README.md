@@ -74,6 +74,15 @@ Need a dedicated server for a 1-week co-op campaign or modpack benchmark without
 
 ---
 
+### Free Zero-Login Server Config Generators (2026)
+
+- Palworld 1.0 `PalWorldSettings.ini` Visual Generator: https://cooprank.com/en/tools/palworld-settings-generator?utm_source=github
+- Minecraft Java 21 Aikar / ZGC Start Script Generator (Exit 137 Guard): https://cooprank.com/en/tools/minecraft-flags-generator?utm_source=github
+- Project Zomboid B41/B42 `WorkshopItems` & `Mods` Parser + UDP 16262 Fix: https://cooprank.com/en/tools/zomboid-mod-config-generator?utm_source=github
+- 7 Days to Die 1.0 `serverconfig.xml` Visual Builder (Darkness Falls / Crossplay): https://cooprank.com/en/tools/7dtd-serverconfig-generator?utm_source=github
+
+---
+
 ## 2. Firewall Ports & SteamCMD App IDs Quick Sheet
 
 Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.com/en/ports** · Structured JSON dataset: [`data/ram-and-ports-2026.json`](./data/ram-and-ports-2026.json)
