@@ -8,13 +8,14 @@
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
 > - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
 > - **Free Embeddable Live TCP Server Status SVG Badge**: https://cooprank.com/en/tools?tab=status (e.g. `https://cooprank.com/api/badge?live=1&ip=mc.hypixel.net&name=Hypixel`)
-> - Step-by-Step Setup, Error-Fix & Buying Guides (98 Playbooks): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Error-Fix & Buying Guides (123 Multilingual Troubleshooting & Hosting Playbooks): https://cooprank.com/en/guides
 > - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
 > - Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`, v1.3.0): https://registry.modelcontextprotocol.io/v0.1/servers?search=cooprank ([`server.json`](./server.json) included in repo root)
 > - Verified MCP Trust Indexes: [mcptry (100/100 · Security A)](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) · [Glama (Grade A)](https://glama.ai/mcp/connectors/io.github.YANW-RGB/cooprank-mcp) · [Serverdex (#18 Games)](https://serverdex.io/server/io-github-yanw-rgb-cooprank-mcp) · [SealKeeper (5/5 OK)](https://sealkeeper.run/agents/cooprank.com/cooprank-com) · [M8ven Trust Index](https://m8ven.ai/mcp/yanw-rgb/game-server-ram-benchmarks)
 > - **Awesome MCP Servers (mcpservers.org Approved)**: https://mcpservers.org/servers/yanw-rgb/game-server-ram-benchmarks
+> - **SaaSHub (Officially Verified)**: https://www.saashub.com/cooprank
 > - Official Engineering Blog (Hashnode) & Dev.to: https://cooprank.hashnode.dev | https://dev.to/saner_yan_8f4c566f7dced53
 > - Enshrouded, Icarus & Valheim 2026 RAM/CPU/Port Benchmarks (Hashnode): https://cooprank.hashnode.dev/enshrouded-icarus-valheim-dedicated-servers-in-2026-real-ram-cpu-port-benchmarks-stop-guessing-slots
 > - HostingSeekers Verified Profile: https://www.hostingseekers.com/company/cooprank/detail
@@ -97,6 +98,17 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 | **Project Zomboid** | `Workshop item version is different` | Stop server cleanly, remove stale `appworkshop_108600.acf`, restart to re-fetch Workshop revisions | [Fix Guide](https://cooprank.com/en/guides/project-zomboid-server-workshop-item-version-different-fix) |
 | **7 Days to Die** | `Could not retrieve server info` / EOS Fail | Open `TCP 26900` + `UDP 26900-26903`, set `EACEnabled=true` + `ServerAllowCrossplay=true` + max 8 players | [Fix Guide](https://cooprank.com/en/guides/7-days-to-die-server-eos-crossplay-connection-failed-fix) |
 
+### 2026 High-Priority Error-Fix & Hosting Deep Links
+
+- Custom Server Domains & Free SRV Generator: https://cooprank.com/en/domains
+- Game Network Boosters (EN / JP): https://cooprank.com/en/boosters · https://cooprank.com/ja/boosters
+- Abiotic Factor Dedicated Server (8 GB · UDP 7777/27015): https://cooprank.com/en/cloud/abiotic-factor
+- 7 Days to Die Dedicated Server (8–16 GB · EOS Crossplay): https://cooprank.com/en/cloud/7-days-to-die
+- Minecraft `Connection reset` / `getsockopt` Fixes: https://cooprank.com/en/guides/minecraft-java-net-socketexception-connection-reset-fix
+- Palworld `EOS Login Timed Out` & `Level.sav` Fixes: https://cooprank.com/en/guides/palworld-eos-login-timed-out-connection-lost-fix
+- Project Zomboid `UDP 16262` & Black-Wall Fix: https://cooprank.com/en/guides/project-zomboid-server-terminated-p2p-connection-lost-fix
+- Don't Starve Together Master+Caves Fix & Hosting: https://cooprank.com/en/guides/best-dont-starve-together-server-hosting-2026
+
 ---
 
 ## 4. Query Live Pricing, RAM Formulas, Error Fixes & Ports via Remote MCP (v1.3.0 / MCP 2025-03-26)
@@ -104,7 +116,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) rated **100/100 (Security Grade A)** on [mcptry.com](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) with **6 read-only tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
 - `estimate_game_server_cost` — live RAM sizing, CoopRank Cloud 60s flat-RAM tier (`managedCloudOption`) & DIY VPS cost comparison
-- `get_deployment_guide` — search all **98** setup, error-fix & buying playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
+- `get_deployment_guide` — search all **123** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
 - `search_cloud_games` — search all 72 Docker-verified instant-deploy games across 16 global hubs
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
