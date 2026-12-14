@@ -56,6 +56,22 @@ Recommended RAM (GB) = Base RAM + (Concurrent Players × Per-Player Overhead) + 
 | **DayZ** | `4 GB + 0.2 GB/p` | 8 GB | 8–12 GB | 16 GB | CF, Expansion, Trader Mods | [Compare](https://cooprank.com/en/games/dayz) |
 | **FiveM (GTA V RP)** | `6 GB + 0.18 GB/p` | 8 GB | 8–12 GB | 16–32 GB | QBCore, ESX, txAdmin OneSync | [Compare](https://cooprank.com/en/games/fivem) |
 
+### Live 7-Day Auto-Destroy Test Pass (Flat Dedicated RAM, Zero Auto-Renew)
+
+Need a dedicated server for a 1-week co-op campaign or modpack benchmark without recurring subscriptions? CoopRank Cloud provides transparent **7-day auto-destroy test passes** (flat dedicated RAM, unlimited player slots, zero auto-renew):
+
+| Dedicated RAM Tier | DE / FI Hubs | Global Hubs (16 Regions) | Pass Model |
+| :--- | :--- | :--- | :--- |
+| **4 GB** | `$3.49` | `$7.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
+| **8 GB** | `$4.99` | `$14.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
+| **16 GB** | `$8.99` | `$28.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
+| **32 GB** | `$15.99` | `$54.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
+
+- Palworld 7-Day Test Pass: https://cooprank.com/en/cloud/palworld?track=weekly_pass&utm_source=github
+- Minecraft 7-Day Test Pass: https://cooprank.com/en/cloud/minecraft?track=weekly_pass&utm_source=github
+- Project Zomboid 7-Day Test Pass: https://cooprank.com/en/cloud/project-zomboid?track=weekly_pass&utm_source=github
+- Free Server Admin & Config Tools: https://cooprank.com/en/tools?utm_source=github
+
 ---
 
 ## 2. Firewall Ports & SteamCMD App IDs Quick Sheet
@@ -100,6 +116,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 
 ### 2026 High-Priority Error-Fix & Hosting Deep Links
 
+- Full 123 Error-Fix & Hosting Playbooks Index (Minecraft `Connection reset`, Palworld `EOS Login Timed Out`, Terraria `Found server`, Abiotic Factor, Project Zomboid `UDP 16262`): https://cooprank.com/en/guides
 - Custom Server Domains & Free SRV Generator: https://cooprank.com/en/domains
 - Game Network Boosters (EN / JP): https://cooprank.com/en/boosters · https://cooprank.com/ja/boosters
 - Abiotic Factor Dedicated Server (8 GB · UDP 7777/27015): https://cooprank.com/en/cloud/abiotic-factor
