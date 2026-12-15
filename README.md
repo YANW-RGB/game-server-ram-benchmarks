@@ -8,7 +8,7 @@
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
 > - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
 > - **Free Embeddable Live TCP Server Status SVG Badge**: https://cooprank.com/en/tools?tab=status (e.g. `https://cooprank.com/api/badge?live=1&ip=mc.hypixel.net&name=Hypixel`)
-> - Step-by-Step Setup, Error-Fix & Buying Guides (143 Multilingual Troubleshooting, Hosting & Alternative Reviews (EN / ZH / ZH-TW / JA & DE DACH, incl. `best-pebblehost-alternative-2026`)): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Error-Fix & Buying Guides (153 Multilingual Troubleshooting, Hosting & Alternative Reviews (EN / ZH / ZH-TW / JA & DE DACH, incl. `best-pebblehost-alternative-2026`)): https://cooprank.com/en/guides
 > - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
@@ -84,6 +84,9 @@ Need a dedicated server for a 1-week co-op campaign or modpack benchmark without
 - Enshrouded `enshrouded_server.json` Generator (v0.7+ `userGroups`, No-Drop Death & Day/Night ns): https://cooprank.com/en/tools/enshrouded-server-config-generator?utm_source=github
 - V Rising Dual-JSON Generator (`TeleportBoundItems: false`, Zero Castle Decay & `ClanSize`): https://cooprank.com/en/tools/v-rising-server-config-generator?utm_source=github
 - Don't Starve Together `cluster.ini`, Master+Caves & Workshop Mod Lua Generator: https://cooprank.com/en/tools/dst-server-config-generator?utm_source=github
+- Icarus `ServerSettings.ini` Generator (Open-World Auto-Resume, Delete Guard & UDP 17777/27015): https://cooprank.com/en/tools/icarus-server-config-generator?utm_source=github
+- Terraria & tModLoader `serverconfig.txt` Generator (Calamity Modpath, Secret Seeds & TCP 7777): https://cooprank.com/en/tools/terraria-server-config-generator?utm_source=github
+- Factorio 2.0 & Space Age `server-settings.json` Generator (Linux Non-Blocking Saving 60 UPS & UDP 34197): https://cooprank.com/en/tools/factorio-server-config-generator?utm_source=github
 
 ---
 
@@ -146,7 +149,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) rated **100/100 (Security Grade A)** on [mcptry.com](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) with **6 read-only tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
 - `estimate_game_server_cost` — live RAM sizing, CoopRank Cloud 60s flat-RAM tier (`managedCloudOption`) & DIY VPS cost comparison
-- `get_deployment_guide` — search all **143** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
+- `get_deployment_guide` — search all **153** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
 - `search_cloud_games` — search all 72 Docker-verified instant-deploy games across 16 global hubs
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
