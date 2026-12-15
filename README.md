@@ -8,7 +8,7 @@
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
 > - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
 > - **Free Embeddable Live TCP Server Status SVG Badge**: https://cooprank.com/en/tools?tab=status (e.g. `https://cooprank.com/api/badge?live=1&ip=mc.hypixel.net&name=Hypixel`)
-> - Step-by-Step Setup, Error-Fix & Buying Guides (123 Multilingual Troubleshooting & Hosting Playbooks): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Error-Fix & Buying Guides (133 Multilingual Troubleshooting & Hosting Playbooks (EN / ZH / ZH-TW / JA & DE DACH)): https://cooprank.com/en/guides
 > - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
@@ -80,6 +80,7 @@ Need a dedicated server for a 1-week co-op campaign or modpack benchmark without
 - Minecraft Java 21 Aikar / ZGC Start Script Generator (Exit 137 Guard): https://cooprank.com/en/tools/minecraft-flags-generator?utm_source=github
 - Project Zomboid B41/B42 `WorkshopItems` & `Mods` Parser + UDP 16262 Fix: https://cooprank.com/en/tools/zomboid-mod-config-generator?utm_source=github
 - 7 Days to Die 1.0 `serverconfig.xml` Visual Builder (Darkness Falls / Crossplay): https://cooprank.com/en/tools/7dtd-serverconfig-generator?utm_source=github
+- Valheim Dedicated Server Script Generator (Metal Portals, World Modifiers & BepInEx/Crossplay Guard): https://cooprank.com/en/tools/valheim-server-config-generator?utm_source=github
 
 ---
 
@@ -125,7 +126,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 
 ### 2026 High-Priority Error-Fix & Hosting Deep Links
 
-- Full 123 Error-Fix & Hosting Playbooks Index (Minecraft `Connection reset`, Palworld `EOS Login Timed Out`, Terraria `Found server`, Abiotic Factor, Project Zomboid `UDP 16262`): https://cooprank.com/en/guides
+- Full 133 Error-Fix & Hosting Playbooks Index (Minecraft `Connection reset`, Palworld `EOS Login Timed Out`, Terraria `Found server`, Abiotic Factor, Project Zomboid `UDP 16262`): https://cooprank.com/en/guides
 - Custom Server Domains & Free SRV Generator: https://cooprank.com/en/domains
 - Game Network Boosters (EN / JP): https://cooprank.com/en/boosters · https://cooprank.com/ja/boosters
 - Abiotic Factor Dedicated Server (8 GB · UDP 7777/27015): https://cooprank.com/en/cloud/abiotic-factor
@@ -142,7 +143,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) rated **100/100 (Security Grade A)** on [mcptry.com](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) with **6 read-only tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
 - `estimate_game_server_cost` — live RAM sizing, CoopRank Cloud 60s flat-RAM tier (`managedCloudOption`) & DIY VPS cost comparison
-- `get_deployment_guide` — search all **123** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
+- `get_deployment_guide` — search all **133** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
 - `search_cloud_games` — search all 72 Docker-verified instant-deploy games across 16 global hubs
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
