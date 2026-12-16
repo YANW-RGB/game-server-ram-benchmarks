@@ -8,7 +8,7 @@
 > - Live Interactive RAM Calculator & Cloud vs. DIY VPS Price Comparison: https://cooprank.com/en/compare
 > - Free Zero-Login Admin Tools (Java 21 Aikar Flags, PalWorldSettings.ini, Ping Radar): https://cooprank.com/en/tools
 > - **Free Embeddable Live TCP Server Status SVG Badge**: https://cooprank.com/en/tools?tab=status (e.g. `https://cooprank.com/api/badge?live=1&ip=mc.hypixel.net&name=Hypixel`)
-> - Step-by-Step Setup, Error-Fix & Buying Guides (155 Multilingual Troubleshooting, Hosting & Alternative Reviews (EN / ZH / ZH-TW / JA & DE DACH, incl. `best-pebblehost-alternative-2026`)): https://cooprank.com/en/guides
+> - Step-by-Step Setup, Error-Fix & Buying Guides (159 Multilingual Troubleshooting, Hosting & Day-0 Pre-Launch Guides for **StarRupture**, **Railborn**, **Westlanders**, and **Subnautica 2** across 5 languages: `English /en`, `Deutsch /de (EUR €)`, `简体中文 /zh`, `繁體中文 /zh-TW`, `日本語 /ja`, incl. `best-pebblehost-alternative-2026`): https://cooprank.com/en/guides
 > - 60s Managed Cloud Hosting (72 Games · 16 Global Hubs · Unlimited Slots): https://cooprank.com/en/cloud
 > - Machine-Readable Knowledge Base (`llms.txt` / `llms-full.txt` / RSS): https://cooprank.com/llms.txt | https://cooprank.com/llms-full.txt | https://cooprank.com/feed.xml
 > - Live Public Read-Only MCP Endpoint (`v1.3.0` · `MCP 2025-03-26` · 6 Tools): `https://cooprank.com/api/mcp` ([Discovery Manifest](https://cooprank.com/.well-known/mcp.json))
@@ -70,6 +70,7 @@ Need a dedicated server for a 1-week co-op campaign, modpack benchmark, or month
 - **DE / FI Direct Hubs (Frankfurt, Nuremberg, Helsinki)**: 4 GB **$2.99 / 7-Day Pass (no auto-renew)** · **$8.99 / mo** | 8 GB **$4.29 / 7-Day Pass** · **$14.49 / mo** | 16 GB **$7.49 / 7-Day Pass** · **$25.99 / mo** | 32 GB **$13.49 / 7-Day Pass** · **$48.99 / mo**
 - **HK & East Asia Direct Hubs (Hong Kong, Shanghai, Guangzhou, Beijing)**: from **$13.49 / mo** (4 GB) · **$23.99 / mo** (8 GB) · **$58.99 / mo** (16 GB)
 - **Global Multi-Region Hubs (Tokyo, Seoul, Singapore, Sydney, US, UK, São Paulo)**: 7-Day Pass from **$7.99** · Monthly from **$25.99**
+- **Deutsch (DACH · EUR € · Frankfurt & Nürnberg)**: https://cooprank.com/de · Palworld: https://cooprank.com/de/cloud/palworld · Minecraft: https://cooprank.com/de/cloud/minecraft · StarRupture: https://cooprank.com/de/cloud/starrupture
 
 - Palworld 7-Day Test Pass: https://cooprank.com/en/cloud/palworld?track=weekly_pass&utm_source=github
 - Minecraft 7-Day Test Pass: https://cooprank.com/en/cloud/minecraft?track=weekly_pass&utm_source=github
@@ -78,7 +79,7 @@ Need a dedicated server for a 1-week co-op campaign, modpack benchmark, or month
 
 ---
 
-### Free Zero-Login Server Config Generators (2026)
+### 12 Free Zero-Login Server Config Generators (2026)
 
 - Palworld 1.0 `PalWorldSettings.ini` Visual Generator: https://cooprank.com/en/tools/palworld-settings-generator?utm_source=github
 - Minecraft Java 21 Aikar / ZGC Start Script Generator (Exit 137 Guard): https://cooprank.com/en/tools/minecraft-flags-generator?utm_source=github
@@ -91,6 +92,7 @@ Need a dedicated server for a 1-week co-op campaign, modpack benchmark, or month
 - Icarus `ServerSettings.ini` Generator (Open-World Auto-Resume, Delete Guard & UDP 17777/27015): https://cooprank.com/en/tools/icarus-server-config-generator?utm_source=github
 - Terraria & tModLoader `serverconfig.txt` Generator (Calamity Modpath, Secret Seeds & TCP 7777): https://cooprank.com/en/tools/terraria-server-config-generator?utm_source=github
 - Factorio 2.0 & Space Age `server-settings.json` Generator (Linux Non-Blocking Saving 60 UPS & UDP 34197): https://cooprank.com/en/tools/factorio-server-config-generator?utm_source=github
+- **StarRupture `DSSettings.txt` & `Password.json` Generator (App ID 3809400 / UDP 7777)**: https://cooprank.com/en/tools/starrupture-server-config-generator · German: https://cooprank.com/de/tools/starrupture-server-config-generator
 
 ---
 
@@ -154,7 +156,7 @@ Full searchable 72-game directory with 1-click UFW commands: **https://cooprank.
 CoopRank exposes a **free, public, read-only JSON-RPC 2.0 MCP endpoint** at `https://cooprank.com/api/mcp` (discovery manifest: `https://cooprank.com/.well-known/mcp.json`) rated **100/100 (Security Grade A)** on [mcptry.com](https://mcptry.com/servers/io.github.YANW-RGB/cooprank-mcp) with **6 read-only tools**:
 - `list_supported_games` — 24 co-op games with exact RAM formulas
 - `estimate_game_server_cost` — live RAM sizing, CoopRank Cloud 60s flat-RAM tier (`managedCloudOption`) & DIY VPS cost comparison
-- `get_deployment_guide` — search all **155** multilingual troubleshooting & hosting playbooks by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
+- `get_deployment_guide` — search all **159** multilingual troubleshooting, Day-0 & hosting playbooks (5 languages: EN, DE, ZH, ZH-TW, JA) by `gameSlug` or error `query` (e.g., `"exit code 137"`) with ready-to-run `quickCommand`
 - `compare_game_boosters` — verified low-ping GPN boosters (ExitLag / GearUP / WTFast)
 - `search_cloud_games` — search all 72 Docker-verified instant-deploy games across 16 global hubs
 - `get_server_ports` — lookup TCP/UDP game ports, query/RCON ports & Linux UFW rules
