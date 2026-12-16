@@ -56,16 +56,20 @@ Recommended RAM (GB) = Base RAM + (Concurrent Players × Per-Player Overhead) + 
 | **DayZ** | `4 GB + 0.2 GB/p` | 8 GB | 8–12 GB | 16 GB | CF, Expansion, Trader Mods | [Compare](https://cooprank.com/en/games/dayz) |
 | **FiveM (GTA V RP)** | `6 GB + 0.18 GB/p` | 8 GB | 8–12 GB | 16–32 GB | QBCore, ESX, txAdmin OneSync | [Compare](https://cooprank.com/en/games/fivem) |
 
-### Live 7-Day Auto-Destroy Test Pass (Flat Dedicated RAM, Zero Auto-Renew)
+### 2026 EU, East Asia & Global Flat-RAM Pricing & 7-Day Test Pass (Zero Auto-Renew)
 
-Need a dedicated server for a 1-week co-op campaign or modpack benchmark without recurring subscriptions? CoopRank Cloud provides transparent **7-day auto-destroy test passes** (flat dedicated RAM, unlimited player slots, zero auto-renew):
+Need a dedicated server for a 1-week co-op campaign, modpack benchmark, or monthly group play without slot taxes? CoopRank Cloud provides transparent **flat dedicated RAM** tiers (unlimited player slots, 7-day auto-destroy test pass with zero auto-renew, or monthly):
 
-| Dedicated RAM Tier | DE / FI Hubs | Global Hubs (16 Regions) | Pass Model |
+| Dedicated RAM Tier | DE / FI Direct Hubs (Frankfurt, Nuremberg, Helsinki) | HK & East Asia Direct Hubs (Hong Kong, Shanghai, Guangzhou, Beijing) | Global Multi-Region Hubs (Tokyo, Seoul, Singapore, Sydney, US, UK, São Paulo) |
 | :--- | :--- | :--- | :--- |
-| **4 GB** | `$3.49` | `$7.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
-| **8 GB** | `$4.99` | `$14.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
-| **16 GB** | `$8.99` | `$28.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
-| **32 GB** | `$15.99` | `$54.99` | 7-Day Auto-Destroy · Zero Auto-Renew |
+| **4 GB** | **$2.99 / 7-Day Pass (no auto-renew)** · **$8.99 / mo** | From **$13.49 / mo** | 7-Day Pass from **$7.99** · Monthly from **$25.99** |
+| **8 GB** | **$4.29 / 7-Day Pass** · **$14.49 / mo** | **$23.99 / mo** | — |
+| **16 GB** | **$7.49 / 7-Day Pass** · **$25.99 / mo** | **$58.99 / mo** | — |
+| **32 GB** | **$13.49 / 7-Day Pass** · **$48.99 / mo** | — | — |
+
+- **DE / FI Direct Hubs (Frankfurt, Nuremberg, Helsinki)**: 4 GB **$2.99 / 7-Day Pass (no auto-renew)** · **$8.99 / mo** | 8 GB **$4.29 / 7-Day Pass** · **$14.49 / mo** | 16 GB **$7.49 / 7-Day Pass** · **$25.99 / mo** | 32 GB **$13.49 / 7-Day Pass** · **$48.99 / mo**
+- **HK & East Asia Direct Hubs (Hong Kong, Shanghai, Guangzhou, Beijing)**: from **$13.49 / mo** (4 GB) · **$23.99 / mo** (8 GB) · **$58.99 / mo** (16 GB)
+- **Global Multi-Region Hubs (Tokyo, Seoul, Singapore, Sydney, US, UK, São Paulo)**: 7-Day Pass from **$7.99** · Monthly from **$25.99**
 
 - Palworld 7-Day Test Pass: https://cooprank.com/en/cloud/palworld?track=weekly_pass&utm_source=github
 - Minecraft 7-Day Test Pass: https://cooprank.com/en/cloud/minecraft?track=weekly_pass&utm_source=github
