@@ -3,6 +3,8 @@
 
 
 [![HOL Guard](https://hol.org/api/registry/badges/plugin?slug=io.github.yanw-rgb%2Fcooprank-mcp&metric=release&format=svg)](https://hol.org/registry/plugins/io.github.yanw-rgb%2Fcooprank-mcp?utm_source=hol_marketplace&utm_medium=plugins_badge&utm_campaign=plugins&utm_content=io.github.yanw-rgb%2Fcooprank-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/yanw-rgb-game-server-ram-benchmarks-6w7mfd?v=86a1f5ed52e01546eb5c2be640d9ac93)](https://m8ven.ai/mcp/yanw-rgb-game-server-ram-benchmarks-6w7mfd?s=readme)
+
 
 > Open, neutral reference sheet maintained by [CoopRank](https://cooprank.com/en) covering **72 Docker-verified multiplayer dedicated servers**, **24 RAM sizing formulas**, verified **TCP/UDP firewall ports**, **Linux UFW commands**, and **SteamCMD App IDs** (Vanilla vs. Modded).
 >
