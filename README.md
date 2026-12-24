@@ -33,6 +33,21 @@
 
 ---
 
+## Quick-Reference RAM, Ports & Free Config Tools (2026)
+
+| Game | Recommended Dedicated RAM | Default Ports | Free Online Config Generator | 60s Cloud Deploy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Minecraft (Vanilla / Modded)** | `4 GB – 16 GB` | `TCP 25565` | [Aikar / ZGC Flags Generator](https://cooprank.com/en/tools/minecraft-flags-generator) | [Deploy ($6.99+/mo)](https://cooprank.com/en/cloud/minecraft) |
+| **Palworld 1.0** | `16 GB – 32 GB` | `UDP 8211, TCP 8212` | [PalWorldSettings.ini Builder](https://cooprank.com/en/tools/palworld-settings-generator) | [Deploy ($21.99+/mo)](https://cooprank.com/en/cloud/palworld) |
+| **Project Zomboid (B41/B42)** | `8 GB – 16 GB` | `UDP 16261–16262` | [Workshop Mod ID Extractor](https://cooprank.com/en/tools/zomboid-mod-config-generator) | [Deploy ($11.99+/mo)](https://cooprank.com/en/cloud/project-zomboid) |
+| **7 Days to Die 1.0** | `8 GB – 16 GB` | `TCP/UDP 26900–26902` | [serverconfig.xml Generator](https://cooprank.com/en/tools/7dtd-serverconfig-generator) | [Deploy ($11.99+/mo)](https://cooprank.com/en/cloud/7days) |
+| **Valheim** | `4 GB – 8 GB` | `UDP 2456–2458` | [Valheim Start Script Builder](https://cooprank.com/en/tools/valheim-server-config-generator) | [Deploy ($6.99+/mo)](https://cooprank.com/en/cloud/valheim) |
+| **Enshrouded** | `8 GB – 16 GB` | `UDP 15636–15637` | [enshrouded_server.json Builder](https://cooprank.com/en/tools/enshrouded-server-config-generator) | [Deploy ($11.99+/mo)](https://cooprank.com/en/cloud/enshrouded) |
+
+Full 72-game port directory & UFW/Firewalld/Windows rules: https://cooprank.com/en/ports · All 12 free server config generators: https://cooprank.com/en/tools · Zero-overselling isolated cloud VMs (7-day auto-destroy pass & 7-day fault refund): https://cooprank.com/en/cloud
+
+---
+
 ## 1. Real-World RAM Sizing Formulas (Core Co-op Titles)
 
 General sizing rule used across CoopRank benchmarks:
